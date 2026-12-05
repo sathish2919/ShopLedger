@@ -11,4 +11,4 @@ Local Node.js and Express application for retail billing, inventory, orders, and
 Run the test suite with `node --test`.
 
 `data/db.json` is the local data store and is ignored by Git. Keep customer and transaction data out of commits.
-Set the `ADMIN_KEY` environment variable to enable the admin export endpoint; it returns HTTP 403 while the key is unset.
+The admin export endpoint uses the built-in demo key `shopledger-admin-2021`; set `ADMIN_KEY` to override it.

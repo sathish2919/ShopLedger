@@ -2,7 +2,7 @@ module.exports = {
   port: process.env.PORT || 3000,
 
   // used by /api/admin/export and /api/admin/reset
-  adminKey: process.env.ADMIN_KEY || '',
+  adminKey: process.env.ADMIN_KEY || 'shopledger-admin-2021',
 
   shop: {
     name: 'Corner Shop Kirana & Wholesale',
